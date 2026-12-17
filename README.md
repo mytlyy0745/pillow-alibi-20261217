@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/mytlyy0745/pillow-alibi-20261217/rank.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 [![reward](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/mytlyy0745/pillow-alibi-20261217/reward.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 
-> You hugged me like a life raft, drooled on me, hit snooze twice — and I'm why you're late? I was holding your head together.
+> Your Honor, he drooled on me, punched me into shape, hit snooze twice: I didn't make him late, I held his head together all night.
 
-125 characters including the trailing newline (cap 160), 25 words.
+131 characters including the trailing newline (cap 160), 25 words.
 
 ## How to run
 

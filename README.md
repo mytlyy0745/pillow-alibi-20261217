@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/mytlyy0745/pillow-alibi-20261217/rank.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 [![reward](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/mytlyy0745/pillow-alibi-20261217/reward.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 
-> You hugged me like a life raft, drooled on me all night, then blamed me for being late? I was literally holding your head together.
+> You hugged me like a life raft, drooled on me, hit snooze twice, then blamed me for being late? I was holding your head together.
 
-132 characters including the trailing newline (cap 160), 25 words.
+130 characters including the trailing newline (cap 160), 25 words.
 
 ## How to run
 

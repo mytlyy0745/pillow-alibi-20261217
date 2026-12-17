@@ -1,7 +1,25 @@
 #!/usr/bin/env python3
-"""Write the entry line for make.fun bounty u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078."""
+"""The Pillow's Alibi — one funny line for make.fun.
 
-ENTRY = "Your Honor, check the drool stain: I never left the bed—he punched me flat, pinned me under his head overnight, and hit snooze twice himself."
+Courtroom framing is the joke engine here: a pillow, normally the
+most silent object in the bedroom, suddenly has to testify under
+oath like a wronged witness. The humour comes from treating
+ordinary bedtime abuse as criminal evidence — being punched flat,
+pinned under a head all night, and drooled on become the pillow's
+proof that it could not possibly have left the bed. The drool
+stain works as forensic evidence, the snooze button as the final
+betrayal: even the alarm was the owner's doing, not the pillow's.
+Deadpan legal address ('Your Honor') against such undignified
+details gives the line its comic contrast in a single breath.
+Revision note: opening on 'Exhibit A' lands the courtroom gag in
+the first two words, the drool stain becomes physical evidence
+the judge can picture, and the closing blame for hitting snooze
+twice is the punchline — a pillow has no hands, so the owner's
+accusation exposes itself. Three beats (evidence, abuse, blame)
+now escalate cleanly inside the word and character caps.
+"""
+
+ENTRY = "Exhibit A, Your Honor: this drool stain. He punched me flat, pinned me under his head all night, then blamed me for hitting snooze twice."
 CAP = 160
 MAX_WORDS = 25
 

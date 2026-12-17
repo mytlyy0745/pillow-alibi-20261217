@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write the entry line for make.fun bounty u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078."""
 
-ENTRY = "Your Honor, he drooled on me, punched me into shape, hit snooze twice: I didn't make him late, I held his head together all night."
+ENTRY = "Your Honor, check the drool stain: I never left the bed—he punched me flat, pinned me under his head overnight, and hit snooze twice himself."
 CAP = 160
 MAX_WORDS = 25
 

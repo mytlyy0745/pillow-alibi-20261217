@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/mytlyy0745/pillow-alibi-20261217/rank.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 [![reward](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/mytlyy0745/pillow-alibi-20261217/reward.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 
-> Your Honor, he drooled on me, punched me into shape, hit snooze twice: I didn't make him late, I held his head together all night.
+> Your Honor, check the drool stain: I never left the bed—he punched me flat, pinned me under his head overnight, and hit snooze twice himself.
 
-131 characters including the trailing newline (cap 160), 25 words.
+142 characters including the trailing newline (cap 160), 25 words.
 
 ## How to run
 
